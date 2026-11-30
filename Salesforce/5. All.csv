@@ -15,7 +15,7 @@ Done,MEDIUM,Maximum Number of Occurrences of a Substring,64.2,0.0055062677944139
 Done,MEDIUM,Power Grid Maintenance,64.2,0.0055895517597558345,https://leetcode.com/problems/power-grid-maintenance,"Array, Hash Table, Depth-First Search, Breadth-First Search, Union-Find, Graph Theory, Heap (Priority Queue), Ordered Set"
 ,MEDIUM,Course Schedule II,62.6,0.00564435884224828,https://leetcode.com/problems/course-schedule-ii,"Depth-First Search, Breadth-First Search, Graph Theory, Topological Sort"
 ,HARD,Distinct Subsequences,60.9,0.005441601467879892,https://leetcode.com/problems/distinct-subsequences,"String, Dynamic Programming"
-,MEDIUM,Minimize Maximum Component Cost,60.9,0.004351932045303131,https://leetcode.com/problems/minimize-maximum-component-cost,"Binary Search, Union-Find, Graph Theory, Sorting"
+Done,MEDIUM,Minimize Maximum Component Cost,60.9,0.004351932045303131,https://leetcode.com/problems/minimize-maximum-component-cost,"Binary Search, Union-Find, Graph Theory, Sorting"
 ,MEDIUM,Merge Intervals,59.0,0.005302562102250053,https://leetcode.com/problems/merge-intervals,"Array, Sorting, Quicksort"
 ,EASY,Split a String in Balanced Strings,59.0,0.008769175639472384,https://leetcode.com/problems/split-a-string-in-balanced-strings,"String, Greedy, Counting"
 ,MEDIUM,Minimum Time to Visit All Houses,59.0,0.006981132075471698,https://leetcode.com/problems/minimum-time-to-visit-all-houses,"Array, Prefix Sum"
